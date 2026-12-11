@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "It works on my machine — where the .env still holds 23 undocumented keys, the cache serves Tuesday's data, and it died at 2:14 a.m. while Sarah from QA watched.";
+  "It works on my machine — where the .env still holds 23 undocumented keys, the cache serves Tuesday's 6 p.m. data, and it died at 2:14 a.m. while Sarah from QA watched.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const outFile = join(outDir, "entry.txt");
